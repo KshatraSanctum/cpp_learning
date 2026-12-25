@@ -8,7 +8,6 @@ int main()
   cout<<"Enter the number to be checked:";
   cin>>n;
   int m=n;
-  
   while(n!=0)
   {
     int r=n%10;
